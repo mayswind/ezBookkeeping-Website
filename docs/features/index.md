@@ -418,6 +418,7 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 
 | Item | Supported Version |
 | --- | --- |
+| Arabic | ≥ 2.3.0 |
 | German | ≥ 0.8.0 |
 | Greek | ≥ 2.0.0 |
 | English | ≥ 0.1.0 |
