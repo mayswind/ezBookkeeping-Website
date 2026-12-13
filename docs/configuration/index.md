@@ -38,7 +38,8 @@ Note that if the same configuration option is set using all three methods above,
 | `cert_key_file` |  | The cert key file path used for `https` protocol. |
 | `unix_socket` |  | The unix socket path for `unix` protocol. |
 | `static_root_path` | `public` | Static file root path. The value can be relative or absolute path. |
-| `enable_gzip` | `false` | Whether to enable gzip compression. |
+| `enable_gzip` | `true` | Whether to enable gzip compression. |
+| `enable_gzip_static` | `true` | Whether to prefer precompressed `.gz` files for static resources when gzip compression is enabled. If disabled or no precompressed file is available, responses eligible for compression are compressed in real time. |
 | `log_request` | `true` | Whether to enable logging each request and execution time. |
 | `request_id_header` | `true` | Whether to enable adding `X-Request-Id` header to response to track user request or error. |
 

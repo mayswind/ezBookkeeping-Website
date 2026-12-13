@@ -38,7 +38,8 @@ ezBookkeeping 使用 ini 文件作为配置文件。
 | `cert_key_file` |  | `https` 协议使用的证书私钥文件路径。 |
 | `unix_socket` |  | `unix` 协议使用的 Unix Socket 路径。 |
 | `static_root_path` | `public` | 静态文件根目录。该值可以设置为相对或绝对路径。 |
-| `enable_gzip` | `false` | 是否开启 gzip 压缩。 |
+| `enable_gzip` | `true` | 是否开启 gzip 压缩。 |
+| `enable_gzip_static` | `true` | 是否在启用 gzip 压缩时优先读取静态资源的预压缩 `.gz` 文件。关闭此选项或预压缩文件不存在时，对符合压缩条件的响应进行实时压缩。 |
 | `log_request` | `true` | 是否开启日志记录请求和执行时间。 |
 | `request_id_header` | `true` | 是否开启添加 `X-Request-Id` 响应头以追踪用户请求或错误。 |
 
