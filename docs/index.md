@@ -90,8 +90,8 @@ sitemap:
           url: /basic_usage/
         - name: Export & Import
           url: /export_and_import/
-        - name: Integration with OpenClaw
-          url: /agent/openclaw
+        - name: Agent Skill
+          url: /agent/skill
     - name: Resources
       links:
         - name: Feature List

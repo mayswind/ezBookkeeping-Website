@@ -90,8 +90,8 @@ sitemap:
           url: /zh_Hans/basic_usage/
         - name: 导出 & 导入
           url: /zh_Hans/export_and_import/
-        - name: 与 OpenClaw 集成
-          url: /zh_Hans/agent/openclaw
+        - name: Agent 技能
+          url: /zh_Hans/agent/skill
     - name: 资源
       links:
         - name: 功能列表
