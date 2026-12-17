@@ -110,8 +110,6 @@ spec:
           value: "http"  # Ingress 处理 HTTPS 卸载
         - name: EBK_SERVER_DOMAIN
           value: "ezbookkeeping.yourdomain"
-        - name: EBK_SERVER_ENABLE_GZIP
-          value: "true"
         - name: EBK_LOG_MODE
           value: "console" # 日志通过 Kubernetes 的 stdout/stderr 收集，可通过 "kubectl logs" 查看
         ports:

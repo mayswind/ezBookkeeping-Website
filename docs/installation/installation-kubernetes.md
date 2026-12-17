@@ -110,8 +110,6 @@ spec:
           value: "http"  # Ingress will handle HTTPS termination
         - name: EBK_SERVER_DOMAIN
           value: "ezbookkeeping.yourdomain"
-        - name: EBK_SERVER_ENABLE_GZIP
-          value: "true"
         - name: EBK_LOG_MODE
           value: "console" # Logs are collected from stdout/stderr in Kubernetes and can be accessed via "kubectl logs"
         ports:

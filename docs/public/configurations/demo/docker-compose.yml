@@ -74,7 +74,6 @@ services:
     environment:
       - "EBK_SERVER_DOMAIN=ezbookkeeping-demo.mayswind.net"
       - "EBK_SERVER_ROOT_URL=https://ezbookkeeping-demo.mayswind.net/"
-      - "EBK_SERVER_ENABLE_GZIP=true"
       - "EBK_MCP_ENABLE_MCP=true"
       - "EBK_DATABASE_TYPE=mysql"
       - "EBK_DATABASE_HOST=mariadb:3306"

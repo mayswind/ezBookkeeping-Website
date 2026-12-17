@@ -103,7 +103,6 @@ services:
       - "8080:8080"
     environment:
       - "EBK_SERVER_DOMAIN=ezbookkeeping.yourdomain"
-      - "EBK_SERVER_ENABLE_GZIP=true"
       - "EBK_DATABASE_TYPE=mysql"
       - "EBK_DATABASE_HOST=mysql:3306"
       - "EBK_DATABASE_NAME=ezbookkeeping"
