@@ -438,6 +438,7 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 | Russian | ≥ 0.8.0 |
 | Slovak | ≥ 2.2.0 |
 | Slovenian | ≥ 1.3.0 |
+| Swedish | ≥ 2.3.0 |
 | Tamil | ≥ 1.3.1 |
 | Thai | ≥ 1.1.0 |
 | Turkish | ≥ 1.3.0 |
