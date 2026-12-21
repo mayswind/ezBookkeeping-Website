@@ -37,6 +37,7 @@ title: 交易 API
 | `tags` | `TransactionTagInfoResponse[]` | 交易标签对象列表 |
 | `pictures` | `TransactionPictureInfoBasicResponse[]` | 交易图片列表 |
 | `comment` | `string` | 交易描述 |
+| `notes` | `string` | 交易详细备注 |
 | `geoLocation` | `TransactionGeoLocationResponse` | 交易地理位置 |
 | `editable` | `boolean` | 交易是否可编辑 |
 
@@ -150,6 +151,38 @@ title: 交易 API
 
 `TransactionInfoResponse[]`
 
+## 获取单笔交易
+
+**API 路径**
+
+`transactions/get.json`
+
+**HTTP 方法**
+
+`GET`
+
+**请求 Header**
+
+| Header | 描述 |
+| --- | --- |
+| `X-Timezone-Name` | IANA 时区名称 |
+| `X-Timezone-Offset` | 时区偏移（分钟） |
+
+**请求参数**
+
+| 字段 | 类型 | 必选 | 描述 |
+| --- | --- | --- | --- |
+| `id` | `string` | 必选 | 交易 ID |
+| `with_pictures` | `boolean` | 可选 | 是否获取图片IDs |
+| `with_notes` | `boolean` | 可选 | 是否获取交易详细备注。若该交易从未保存过详细备注，则不返回 `notes` 字段 |
+| `trim_account` | `boolean` | 可选 | 是否获取账户ID而不是账户对象 |
+| `trim_category` | `boolean` | 可选 | 是否获取交易分类ID而不是交易分类对象 |
+| `trim_tag` | `boolean` | 可选 | 是否获取交易标签ID而不是交易标签对象 |
+
+**返回数据结构**
+
+`TransactionInfoResponse`
+
 ## 添加新交易
 
 **API 路径**
@@ -189,6 +222,7 @@ title: 交易 API
 | `tagIds` | `string[]` | 可选 | 交易标签 IDs |
 | `pictureIds` | `string[]` | 可选 | 交易图片 IDs |
 | `comment` | `string` | 可选 | 交易描述 |
+| `notes` | `string` | 可选 | 交易详细备注 |
 | `geoLocation` | `TransactionGeoLocationRequest` | 可选 | 交易地理位置 |
 
 ## 修改交易
@@ -231,6 +265,7 @@ title: 交易 API
 | `tagIds` | `string[]` | 可选 | 交易标签 IDs |
 | `pictureIds` | `string[]` | 可选 | 交易图片 IDs |
 | `comment` | `string` | 可选 | 交易描述 |
+| `notes` | `string` | 可选 | 交易详细备注 |
 | `geoLocation` | `TransactionGeoLocationRequest` | 可选 | 交易地理位置 |
 
 ## 删除交易

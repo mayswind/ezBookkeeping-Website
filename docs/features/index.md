@@ -30,7 +30,8 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 | Tags | ≥ 0.1.0 |
 | Geographic location | ≥ 0.3.0 |
 | Images | ≥ 0.6.0 |
-| Notes / Description | ≥ 0.1.0 |
+| Description | ≥ 0.1.0 |
+| Notes | ≥ 2.3.0 |
 
 ## Transaction Capabilities
 
@@ -55,7 +56,7 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 | Category icon (user custom) | ≥ 2.0.0 |
 | Category color | ≥ 0.1.0 |
 | Category display order | ≥ 0.1.0 |
-| Category notes / description | ≥ 0.1.0 |
+| Category description | ≥ 0.1.0 |
 
 ## Transaction Tag Data
 
@@ -80,7 +81,7 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 | Credit card credit limit | ≥ 2.0.0 |
 | Account archiving (hidden accounts) | ≥ 0.1.0 |
 | Account display order | ≥ 0.1.0 |
-| Account notes / description | ≥ 0.1.0 |
+| Account description | ≥ 0.1.0 |
 | Last reconciled time | ≥ 1.5.0 |
 
 ## Transaction Query Features
@@ -94,7 +95,7 @@ ezBookkeeping uses a lightweight tech stack and an efficient architecture to kee
 | Filter by account | ≥ 0.1.0 |
 | Filter by tags | ≥ 0.5.0 |
 | Filter by amount | ≥ 0.5.0 |
-| Filter by notes / description | ≥ 0.1.0 |
+| Filter by description | ≥ 0.1.0 |
 | Sort by date | ≥ 0.1.0 |
 | Sort by amount | ≥ 1.3.0 (Insights Explorer feature) |
 | Advanced queries | ≥ 1.3.0 (Insights Explorer feature) |

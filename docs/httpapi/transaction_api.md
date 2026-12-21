@@ -37,6 +37,7 @@ title: Transaction API
 | `tags` | `TransactionTagInfoResponse[]` | Transaction tag objects |
 | `pictures` | `TransactionPictureInfoBasicResponse[]` | Transaction picture list |
 | `comment` | `string` | Transaction description |
+| `notes` | `string` | Transaction notes |
 | `geoLocation` | `TransactionGeoLocationResponse` | Transaction geographic location |
 | `editable` | `boolean` | Whether the transaction is editable |
 
@@ -150,6 +151,38 @@ title: Transaction API
 
 `TransactionInfoResponse[]`
 
+## Retrieve a single transaction
+
+**API Path**
+
+`transactions/get.json`
+
+**HTTP Method**
+
+`GET`
+
+**Request Header**
+
+| Header | Description |
+| --- | --- |
+| `X-Timezone-Name` | IANA time zone name |
+| `X-Timezone-Offset` | Time zone offset (minutes) |
+
+**Request Parameters**
+
+| Field | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | `string` | Required | Transaction ID |
+| `with_pictures` | `boolean` | Optional | Whether to get the picture IDs |
+| `with_notes` | `boolean` | Optional | Whether to include transaction notes. The `notes` field is omitted if no notes have ever been saved for the transaction |
+| `trim_account` | `boolean` | Optional | Whether to get the account ID instead of account object |
+| `trim_category` | `boolean` | Optional | Whether to get the transaction category ID instead of category object |
+| `trim_tag` | `boolean` | Optional | Whether to get the tag IDs instead of tag object |
+
+**Response Data Structure**
+
+`TransactionInfoResponse`
+
 ## Add a new transaction
 
 **API Path**
@@ -189,6 +222,7 @@ title: Transaction API
 | `tagIds` | `string[]` | Optional | Transaction tag IDs |
 | `pictureIds` | `string[]` | Optional | Transaction picture IDs |
 | `comment` | `string` | Optional | Transaction description |
+| `notes` | `string` | Optional | Transaction notes |
 | `geoLocation` | `TransactionGeoLocationRequest` | Optional | Transaction geographic location |
 
 ## Modify transaction
@@ -231,6 +265,7 @@ title: Transaction API
 | `tagIds` | `string[]` | Optional | Transaction tag IDs |
 | `pictureIds` | `string[]` | Optional | Transaction picture IDs |
 | `comment` | `string` | Optional | Transaction description |
+| `notes` | `string` | Optional | Transaction notes |
 | `geoLocation` | `TransactionGeoLocationRequest` | Optional | Transaction geographic location |
 
 ## Delete transaction
