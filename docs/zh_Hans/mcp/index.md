@@ -178,7 +178,7 @@ ezBookkeeping 的 MCP 服务需要通过特殊的令牌进行访问，您可以�
 | `match_mode` | `string` | 可选 | 关键词匹配模式（留空使用数据库默认设置，ignore_case：忽略大小写） |
 | `count` | `number` | 可选 | 返回结果最大的数量（默认：100） |
 | `page` | `number` | 可选 | 用于分页的页码（默认：1） |
-| `response_fields` | `string` | 可选 | 结果中包含的可选字段列表，使用逗号分隔（留空表示除 id 外的所有字段，可选字段：id, time, currency, category_name, account_name, comment） |
+| `response_fields` | `string` | 可选 | 结果中包含的可选字段列表，使用逗号分隔（留空表示除 id 和 notes 外的所有字段，可选字段：id, time, currency, category_name, account_name, comment, notes） |
 
 **返回参数**
 
@@ -204,6 +204,7 @@ ezBookkeeping 的 MCP 服务需要通过特殊的令牌进行访问，您可以�
 | `destination_currency` | `string` | 可选 | 转账交易目标金额的货币代码 |
 | `destination_account_name` | `string` | 可选 | 转账交易的目标账户名 |
 | `comment` | `string` | 可选 | 交易备注 |
+| `notes` | `string` | 可选 | 交易详细备注 |
 
 ### 添加交易
 

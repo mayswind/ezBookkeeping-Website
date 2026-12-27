@@ -178,7 +178,7 @@ None
 | `match_mode` | `string` | Optional | Match mode for keyword search (leave empty for database default setting, ignore_case for case-insensitive search) |
 | `count` | `number` | Optional | Maximum number of results to return (default: 100) |
 | `page` | `number` | Optional | Page number for pagination (default: 1) |
-| `response_fields` | `string` | Optional | Comma-separated list of optional fields to include in the response (leave empty for all fields except id, available fields: id, time, currency, category_name, account_name, comment) |
+| `response_fields` | `string` | Optional | Comma-separated list of optional fields to include in the response (leave empty for all fields except id and notes, available fields: id, time, currency, category_name, account_name, comment, notes) |
 
 **Response Parameters**
 
@@ -204,6 +204,7 @@ None
 | `destination_currency` | `string` | Optional | Currency code of the destination amount for transfer transactions |
 | `destination_account_name` | `string` | Optional | Destination account name for transfer transactions |
 | `comment` | `string` | Optional | Description of the transaction |
+| `notes` | `string` | Optional | Notes of the transaction |
 
 ### Add transaction
 
