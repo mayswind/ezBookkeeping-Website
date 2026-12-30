@@ -6,7 +6,7 @@ title: 开发
 
 ## 准备
 
-ezBookkeeping 使用 Golang 和 TypeScript 编写。在您开始开发前，你需要安装 [Git](https://git-scm.com/)、[Golang](https://golang.org/)、[GCC](https://gcc.gnu.org/)、[Node.js](https://nodejs.org/) 和 [NPM](https://www.npmjs.com/)。ezBookkeeping 的发布包和 Docker 镜像使用 Golang 1.27 和 Node.js 26.x 进行编译。ezBookkeeping 之前版本依赖的 Golang 版本可以在 [系统要求](/zh_Hans/installation/system_requirements) 中找到。
+ezBookkeeping 使用 Golang 和 TypeScript 编写。在您开始开发前，你需要安装 [Git](https://git-scm.com/)、[Golang](https://golang.org/)、[GCC](https://gcc.gnu.org/)（macOS 和 FreeBSD 上使用 [Clang](https://clang.llvm.org/)）、[Node.js](https://nodejs.org/) 和 [NPM](https://www.npmjs.com/)。ezBookkeeping 的发布包和 Docker 镜像使用 Golang 1.27 和 Node.js 26.x 进行编译。ezBookkeeping 之前版本依赖的 Golang 版本可以在 [系统要求](/zh_Hans/installation/system_requirements) 中找到。
 
 ## 下载源代码
 
@@ -30,7 +30,7 @@ $ git clone https://github.com/mayswind/ezbookkeeping.git
 
 ### 构建前端文件
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh frontend
@@ -52,7 +52,7 @@ PS > .\build.ps1 frontend
 
 ### 构建后端文件
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh backend
@@ -74,7 +74,7 @@ PS > .\build.ps1 backend
 
 ### 构建完整包
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh package -o ezbookkeeping.tar.gz

@@ -6,7 +6,7 @@ title: Developing
 
 ## Preparation
 
-ezBookkeeping is written in Golang and TypeScript. You should install [Git](https://git-scm.com/), [Golang](https://golang.org/), [GCC](https://gcc.gnu.org/), [Node.js](https://nodejs.org/) and [NPM](https://www.npmjs.com/) before you start to develop. The release package and docker image of ezBookkeeping is compiled in Golang 1.27 and Node.js 26.x. The Go versions required by previous ezBookkeeping releases can be found in [System Requirements](/installation/system_requirements).
+ezBookkeeping is written in Golang and TypeScript. You should install [Git](https://git-scm.com/), [Golang](https://golang.org/), [GCC](https://gcc.gnu.org/) ([Clang](https://clang.llvm.org/) on macOS and FreeBSD), [Node.js](https://nodejs.org/) and [NPM](https://www.npmjs.com/) before you start to develop. The release package and docker image of ezBookkeeping is compiled in Golang 1.27 and Node.js 26.x. The Go versions required by previous ezBookkeeping releases can be found in [System Requirements](/installation/system_requirements).
 
 ## Download the source code
 
@@ -30,7 +30,7 @@ You can use `build.sh` / `build.bat` / `build.ps1` script to build frontend file
 
 ### Building frontend files
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh frontend
@@ -52,7 +52,7 @@ The frontend files will be built and be placed in the `dist` directory.
 
 ### Building backend file
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh backend
@@ -74,7 +74,7 @@ The backend file will be built and be placed in the project directory and the fi
 
 ### Building full package
 
-**Linux / macOS**
+**Linux / macOS / FreeBSD**
 
 ```shell
 $ ./build.sh package -o ezbookkeeping.tar.gz
