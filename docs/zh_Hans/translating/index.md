@@ -50,8 +50,8 @@ ezBookkeeping 允许用户更改多项区域设置，如日期、时间、数字
 | `shortTimeFormat` | [`/src/core/datetime.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/datetime.ts) 中的 `ShortTimeFormat` | 默认短时间格式，支持 `HourMinute`（24小时制）、`MeridiemIndicatorHourMinute`（12小时制，上午/下午标识在前） 和 `HourMinuteMeridiemIndicator`（12小时制，上午/下午标识在后） |
 | `currencyDisplayType` | [`/src/core/currency.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/currency.ts) 中的 `CurrencyDisplayType` | 默认货币显示类型，支持 `None`、`SymbolBeforeAmount`、`SymbolAfterAmount`、`SymbolBeforeAmountWithoutSpace`、`SymbolAfterAmountWithoutSpace`、`CodeBeforeAmount`、`CodeAfterAmount`、`UnitBeforeAmount`、`UnitAfterAmount`、`NameBeforeAmount` 和 `NameAfterAmount` |
 | `numeralSystem` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `NumeralSystem` | 默认数字系统，支持 `WesternArabicNumerals`、`EasternArabicNumerals`、`PersianDigits`、`BurmeseNumerals` 和 `DevanagariNumerals` |
-| `decimalSeparator` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `DecimalSeparator` | 默认小数点，支持 `Dot` 和 `Comma` |
-| `digitGroupingSymbol` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `DigitGroupingSymbol` | 默认数字分组符号，支持 `Dot`、`Comma`、`Space` 和 `Apostrophe` |
+| `decimalSeparator` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `DecimalSeparator` | 默认小数点，支持 `Dot`、`Comma` 和 `Arabic` |
+| `digitGroupingSymbol` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `DigitGroupingSymbol` | 默认数字分组符号，支持 `Dot`、`Comma`、`Space`、`Apostrophe` 和 `Arabic` |
 | `digitGrouping` | [`/src/core/numeral.ts`](https://github.com/mayswind/ezbookkeeping/blob/main/src/core/numeral.ts) 中的 `DigitGroupingType` | 默认数字分组类型，支持 `None`、`ThousandsSeparator` 和 `IndianNumberGrouping` |
 
 另外，各语言文件的 `format` 对象中定义了各种长度的日期格式（年月日、月日年 及 日月年）和时间格式（24小时制、上午/下午标识在前的12小时制 及 上午/下午标识在后的12小时制），这些格式支持如下的占位符：
